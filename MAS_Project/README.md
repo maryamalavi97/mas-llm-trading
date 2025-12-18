@@ -27,7 +27,8 @@ The system demonstrates **Emergent Behavior** (volatility clustering) and utiliz
 * `llm_client.py`: Handles the connection to Google Gemini API with strict JSON parsing.
 * `run.py`: Runs a single visual simulation with real-time graphs (Best for Demo).
 * `run_experiments.py`: Runs 50+ batch simulations to collect data for analysis (Best for Experiments).
-* `plot_scenarios.py`: Creating figures based on the results extracted from `run_experiments.py`
+* `plot_scenarios.py`: Creating figures on emergent behavior and scenario comparison based on the results extracted 
+* from `run_experiments.py` 
 * `data/`: Contains the input CSV for news headlines.
 
 ## 4. Installation
@@ -65,7 +66,7 @@ Due to GitHub file size limits, the dataset is hosted externally.
 Once the data is ready, run:
 ```bash
 python run.py
-
+```
 ---
 
 ### Option B: Run the Experiments (Analysis Mode)
