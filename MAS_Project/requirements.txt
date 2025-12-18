@@ -1,0 +1,5 @@
+mesa
+pandas
+matplotlib
+numpy
+google-genai

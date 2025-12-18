@@ -1,0 +1,17 @@
+scenario,agent_type,mean,std
+baseline,contrarian,995.98,25.35
+baseline,random,996.35,24.86
+baseline,trend,995.11,27.1
+both,contrarian,1051.71,31.35
+both,llm_aggressive,1102.11,83.31
+both,llm_cautious,1065.94,62.44
+both,random,1066.81,45.31
+both,trend,1094.67,65.57
+llm_aggressive,contrarian,1019.01,34.96
+llm_aggressive,llm_aggressive,1014.88,86.07
+llm_aggressive,random,1018.31,48.61
+llm_aggressive,trend,1023.79,60.44
+llm_cautious,contrarian,1012.3,41.51
+llm_cautious,llm_cautious,997.83,63.35
+llm_cautious,random,1012.48,40.62
+llm_cautious,trend,1018.76,46.91

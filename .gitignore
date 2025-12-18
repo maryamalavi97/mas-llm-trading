@@ -1,0 +1,12 @@
+# Ignore the large CSV
+MAS_Project/data/analyst_ratings_processed.csv
+
+
+# Standard Python ignores
+__pycache__/
+*.py[cod]
+.env
+venv/
+.idea/
+.vscode/
+*.DS_Store
